@@ -1,0 +1,68 @@
+{
+  "nz": 56,
+  "ny": 260,
+  "nx": 320,
+  "order": "C",
+  "labels": {
+    "muscle": 0,
+    "fat": 1,
+    "connective": 2,
+    "air": 255
+  },
+  "stages": [
+    {
+      "key": "input",
+      "name": "0. \uc785\ub825 \ud655\ub960\ub9f5 (p_fat)",
+      "type": "scalar",
+      "file": "stage_input.bin.gz"
+    },
+    {
+      "key": "seeds",
+      "name": "1. \uc9c0\ubc29 Seed \uc810",
+      "type": "points"
+    },
+    {
+      "key": "blob",
+      "name": "2. Seed \ud0c0\uc6d0\ud615 \ub369\uc5b4\ub9ac (\uc8fc\ub825)",
+      "type": "scalar",
+      "file": "stage_blob.bin.gz"
+    },
+    {
+      "key": "voronoi",
+      "name": "3. Voronoi \uc601\uc5ed\uacbd\uacc4 seam",
+      "type": "scalar",
+      "file": "stage_voronoi.bin.gz"
+    },
+    {
+      "key": "worley",
+      "name": "4. Worley \ubcf4\uc870 \ud14d\uc2a4\ucc98",
+      "type": "scalar",
+      "file": "stage_worley.bin.gz"
+    },
+    {
+      "key": "ridged",
+      "name": "5. Ridged \uacbd\uacc4 \ubcc0\uc870",
+      "type": "scalar",
+      "file": "stage_ridged.bin.gz"
+    },
+    {
+      "key": "branches",
+      "name": "6. L-System \uc5f0\uacb0\uc120",
+      "type": "scalar",
+      "file": "stage_branches.bin.gz"
+    },
+    {
+      "key": "final",
+      "name": "7. \ucd5c\uc885 \ub9c8\ube14\ub9c1",
+      "type": "labels",
+      "file": "labels.bin.gz"
+    }
+  ],
+  "stats": {
+    "fat_pct": 10.460293612637363,
+    "connective_pct": 5.660134787087912,
+    "muscle_pct": 46.16803313873626,
+    "tissue_voxels": 2902144,
+    "n_seeds": 4000
+  }
+}
